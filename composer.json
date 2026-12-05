@@ -1,0 +1,22 @@
+{
+    "name": "shoofai/shoofai",
+    "description": "The official PHP client for the Shoof AI API: AI search, answers and recommendations for online stores and content sites, in many languages.",
+    "type": "library",
+    "keywords": ["shoof", "shoof ai", "search", "ai search", "semantic search", "search api", "ai answers", "recommendations", "multilingual search"],
+    "homepage": "https://shoofai.com",
+    "license": "MIT",
+    "authors": [{ "name": "Shoof AI", "email": "support@shoofai.com", "homepage": "https://shoofai.com" }],
+    "support": {
+        "docs": "https://docs.shoofai.com/sdks/php/",
+        "email": "support@shoofai.com",
+        "issues": "https://shoofai.com/support/"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "ShoofAI\\": "src/" }
+    }
+}
